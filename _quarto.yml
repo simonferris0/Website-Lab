@@ -1,0 +1,37 @@
+project:
+  type: website
+
+website:
+  title: "FerrisSite"
+
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: About
+        href: about.qmd
+      - text: Projects
+        href: projects.qmd
+
+    right:
+      - icon: github
+        href: https://github.com/
+      - icon: linkedin
+        href: https://linkedin.com/
+
+  page-footer:
+    left: "© 2026 FerrisSite"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+
+
+
